@@ -83,6 +83,6 @@ portfolio = {
 
     "GitHub": """
 Ссылка на мой GitHub:
-(ссылка)
+(https://github.com/kanatkausar10-droid/my-it-journey.git)
 """
 }
